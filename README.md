@@ -1,5 +1,10 @@
 # Realtime Webchat
-Using gorilla websocket
+Create Realtime Webchat in Go using gorilla websocket
+
+### Tech Stack
+- Golang
+- Gorilla Websocket
+- Html, CSS, JavaScript
 
 ### How to run
 ```Bash
